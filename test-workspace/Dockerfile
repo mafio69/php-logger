@@ -1,4 +1,4 @@
-FROM php:8.2.35-cli
+FROM php:8.3.38-cli
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends unzip git \
